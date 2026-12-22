@@ -15,6 +15,7 @@
 [![NIRNAY Live](https://img.shields.io/badge/🏛️_NIRNAY-Live_Platform-FF9933?style=for-the-badge&logo=vercel&logoColor=white)](https://nirnay-seven.vercel.app/login)
 [![EGRAM Live](https://img.shields.io/badge/📱_EGRAM-Live_App-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://egram-project.vercel.app/)
 [![TaxShield Live](https://img.shields.io/badge/⚡_TaxShield_AI-Live_Demo-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://taxshield-ai-zeta.vercel.app)
+[![ShopSense Live](https://img.shields.io/badge/🛒_ShopSense-Live_Marketplace-1E3A8A?style=for-the-badge&logo=render&logoColor=white)](https://shopsense-web.onrender.com/)
 
 <br/>
 
@@ -66,6 +67,17 @@
 - **AI Document Scanner:** Automated invoice/receipt OCR data extraction powered by **Gemini AI**.
 - **Real-Time Analytics:** Interactive tax savings breakdown, GST compliance metrics, and automated expense categorization.
 - **Tech Stack:** **React, Vite, Express.js, MongoDB, Tailwind CSS, Vercel**.
+
+<br/>
+
+### 4. 🛒 [ShopSense — Multi-Vendor E-Commerce Marketplace with BI & ML Analytics](https://github.com/Adichowdary/ShopSense)
+> **Infosys Internship Project | Full-Stack Django + FastAPI Marketplace & Analytics Platform**  
+> 🌐 **Live Website:** [https://shopsense-web.onrender.com](https://shopsense-web.onrender.com/) &nbsp;|&nbsp; [![Live Demo](https://img.shields.io/badge/Live_Demo-shopsense--web.onrender.com-1E3A8A?style=flat-square&logo=render&logoColor=white)](https://shopsense-web.onrender.com/) &nbsp;|&nbsp; [![API Docs](https://img.shields.io/badge/FastAPI_Docs-shopsense--api-059669?style=flat-square&logo=fastapi&logoColor=white)](https://shopsense-api-s6w8.onrender.com/docs)
+
+- **Multi-Vendor Marketplace:** Role-separated **Customer**, **Vendor**, and **Admin** portals with atomic checkout (`select_for_update()`), strict address validation, vendor-isolated order fulfillment, and INR (`₹`) currency.
+- **BI & Machine Learning Analytics:** Executive KPIs, RFM customer segmentation (KMeans), Holt-Winters demand forecasting, co-purchase product recommendations, and PDF/Excel report exports.
+- **Security & Interactive UI:** HMAC-SHA256 signed FastAPI tokens, `django-axes` lockout protection, CSP/HSTS headers, Dark/Light themes, and settings-based 3D Seasonal Experience.
+- **Tech Stack:** **Django 5.2, FastAPI, PostgreSQL (Neon), Redis (Upstash), Cloudinary, WhiteNoise, Docker, Render**.
 
 ---
 
